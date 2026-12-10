@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Local runs: only the testers' own settings (no user hooks such as Telegram, no MCP servers), subscription login
+unset ANTHROPIC_API_KEY ANTHROPIC_BASE_URL ANTHROPIC_AUTH_TOKEN
+exec "/c/Users/labaz/.local/bin/claude" --setting-sources project,local --strict-mcp-config "$@"
