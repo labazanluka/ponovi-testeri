@@ -57,6 +57,12 @@ are long), buttons hidden under the keyboard or the home bar, the floating
 glass menu at the bottom covering content, untranslated text, and anything a
 16-year-old would not understand.
 
+## Budget for this app
+This run is meant to be thorough: use about 60 actions instead of 30, and
+cover every point of "What to cover" before writing the report. Look at each
+screenshot closely (edges, the bottom bar, long Croatian words, contrast)
+before the next action.
+
 ## Report language
 Write `report.md` and every `title` in `findings.json` in Croatian, in simple
 words a non-technical reader understands. Keep the file structure and field

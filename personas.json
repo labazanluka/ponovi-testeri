@@ -277,5 +277,68 @@
     "locale": "en-GB",
     "geo": [45.815, 15.9819],
     "device": {"simulator": "iPhone 16", "ios": 18, "text_size": "extra-large", "theme": "light"}
+  },
+  {
+    "id": "lana",
+    "platform": "web",
+    "profile": "Učenica, 17, velik iPhone, isključene animacije jer joj smetaju.",
+    "goal": "Dodati lekciju i proći vježbu do kraja, pa provjeriti rezultat.",
+    "locale": "hr-HR",
+    "geo": [45.815, 15.9819],
+    "device": {"name": "iPhone 15 Pro Max, Safari (WebKit)", "emulate": "iPhone 15 Pro Max", "theme": "light", "reduce_motion": true}
+  },
+  {
+    "id": "toma",
+    "platform": "web",
+    "profile": "Učenik, 16, pojačan kontrast na mobitelu, sve čita na brzinu.",
+    "goal": "Isprobati kartice i ispit na vrijeme na lekciji Primjer.",
+    "locale": "hr-HR",
+    "geo": [44.1194, 15.2314],
+    "device": {"name": "Pixel 7, Chrome (Chromium)", "emulate": "Pixel 7", "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "petra",
+    "platform": "android",
+    "profile": "Učenica, 16, uči na obiteljskom tabletu, voli vidjeti sve odjednom.",
+    "goal": "Dodati lekciju i vježbati na velikom ekranu, provjeriti izgleda li sve kako treba.",
+    "locale": "hr-HR",
+    "geo": [45.3271, 14.4422],
+    "device": {"name": "Pixel Tablet, Android 14", "profile": "pixel_tablet", "android_api": 34, "font_scale": 1.0, "theme": "light"}
+  },
+  {
+    "id": "marko",
+    "platform": "android",
+    "profile": "Učenik, 17, slabovidan, koristi najveća slova na Androidu (200%) i pojačan kontrast.",
+    "goal": "Pročitati svaki ekran i proći jednu vježbu bez zumiranja.",
+    "locale": "hr-HR",
+    "geo": [45.555, 18.6955],
+    "device": {"name": "Pixel 7, Android 14, 200% font", "profile": "pixel_7", "android_api": 34, "font_scale": 2.0, "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "jakov",
+    "platform": "android",
+    "profile": "Učenik, 15, uči u autobusu jednom rukom, internet stalno pada, tamni način, daltonist (crveno-zeleno).",
+    "goal": "Vježbati pitanja dok veza pada i provjeriti razumije li je li odgovor točan bez boja.",
+    "locale": "hr-HR",
+    "geo": [43.5081, 16.4402],
+    "device": {"name": "Pixel 4, Android 11", "profile": "pixel_4", "android_api": 30, "font_scale": 1.0, "theme": "dark", "network": "flaky", "color_filter": "deuteranopia"}
+  },
+  {
+    "id": "sara",
+    "platform": "ios",
+    "profile": "Učenica, 15, uči na iPadu za stolom.",
+    "goal": "Proći uvod, dodati lekciju i vježbati na iPadu, provjeriti izgled na velikom ekranu.",
+    "locale": "hr-HR",
+    "geo": [45.815, 15.9819],
+    "device": {"simulator": "iPad Air 11-inch (M2)", "ios": 18, "text_size": "large", "theme": "light"}
+  },
+  {
+    "id": "borna",
+    "platform": "ios",
+    "profile": "Učenik, 16, slabovidan, najveća pristupačna slova na iPhoneu, pojačan kontrast, isključene animacije, tamni način.",
+    "goal": "Proći uvod i jednu vježbu; prijaviti svaki odrezan ili skriven tekst.",
+    "locale": "hr-HR",
+    "geo": [44.1194, 15.2314],
+    "device": {"simulator": "iPhone SE (3rd generation)", "ios": 18, "text_size": "accessibility-extra-extra-extra-large", "theme": "dark", "increase_contrast": true, "reduce_motion": true}
   }
 ]
