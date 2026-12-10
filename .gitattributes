@@ -3,3 +3,4 @@
 *.py text eol=lf
 *.yml text eol=lf
 scripts/android/shim/* text eol=lf
+lokalno/bin/* text eol=lf
